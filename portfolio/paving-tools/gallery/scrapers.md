@@ -14,8 +14,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v5.stl"><b>스크래퍼 V5</b><br><img src="../images/rotation/print-307.gif" width="100%" alt="스크래퍼 V5"></a><br><sub>STL　·　75 × 69 × 30 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_stand_v1.stl"><b>스크래퍼 받침 V1</b><br><img src="../images/rotation/print-318.gif" width="100%" alt="스크래퍼 받침 V1"></a><br><sub>STL　·　56 × 94 × 35 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v5.stl"><b>스크래퍼 V5</b></a><br><a href="../exports/scrapers/rg2_scraper_v5.stl"><img src="../images/rotation/print-307.gif" width="100%" alt="스크래퍼 V5"></a><br><sub>STL　·　75 × 69 × 30 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_stand_v1.stl"><b>스크래퍼 받침 V1</b></a><br><a href="../exports/scrapers/rg2_scraper_stand_v1.stl"><img src="../images/rotation/print-318.gif" width="100%" alt="스크래퍼 받침 V1"></a><br><sub>STL　·　56 × 94 × 35 mm</sub></td>
 </tr>
 </table>
 
@@ -25,15 +25,15 @@ V2에서는 손잡이의 모서리를 다듬고 V3에서는 날을 두껍게 했
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v1.stl"><b>스크래퍼 V1</b><br><img src="../images/rotation/print-316.gif" width="100%" alt="스크래퍼 V1"></a><br><sub>STL　·　28 × 75 × 69 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v2.stl"><b>스크래퍼 V2</b><br><img src="../images/rotation/print-315.gif" width="100%" alt="스크래퍼 V2"></a><br><sub>STL　·　75 × 69 × 28 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v1.stl"><b>스크래퍼 V1</b></a><br><a href="../exports/scrapers/rg2_scraper_v1.stl"><img src="../images/rotation/print-316.gif" width="100%" alt="스크래퍼 V1"></a><br><sub>STL　·　28 × 75 × 69 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v2.stl"><b>스크래퍼 V2</b></a><br><a href="../exports/scrapers/rg2_scraper_v2.stl"><img src="../images/rotation/print-315.gif" width="100%" alt="스크래퍼 V2"></a><br><sub>STL　·　75 × 69 × 28 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v3.stl"><b>스크래퍼 V3</b><br><img src="../images/rotation/print-313.gif" width="100%" alt="스크래퍼 V3"></a><br><sub>STL　·　75 × 69 × 28 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v4.stl"><b>스크래퍼 V4</b><br><img src="../images/rotation/print-311.gif" width="100%" alt="스크래퍼 V4"></a><br><sub>STL　·　75 × 69 × 28 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v3.stl"><b>스크래퍼 V3</b></a><br><a href="../exports/scrapers/rg2_scraper_v3.stl"><img src="../images/rotation/print-313.gif" width="100%" alt="스크래퍼 V3"></a><br><sub>STL　·　75 × 69 × 28 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v4.stl"><b>스크래퍼 V4</b></a><br><a href="../exports/scrapers/rg2_scraper_v4.stl"><img src="../images/rotation/print-311.gif" width="100%" alt="스크래퍼 V4"></a><br><sub>STL　·　75 × 69 × 28 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v4_1.stl"><b>스크래퍼 V4.1</b><br><img src="../images/rotation/print-309.gif" width="100%" alt="스크래퍼 V4.1"></a><br><sub>STL　·　75 × 69 × 28 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/scrapers/rg2_scraper_v4_1.stl"><b>스크래퍼 V4.1</b></a><br><a href="../exports/scrapers/rg2_scraper_v4_1.stl"><img src="../images/rotation/print-309.gif" width="100%" alt="스크래퍼 V4.1"></a><br><sub>STL　·　75 × 69 × 28 mm</sub></td>
 <td></td>
 </tr>
 </table>
@@ -44,15 +44,15 @@ V2에서는 손잡이의 모서리를 다듬고 V3에서는 날을 두껍게 했
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v5.stl"><b>그립 시험편 V5</b><br><img src="../images/rotation/print-308.gif" width="100%" alt="그립 시험편 V5"></a><br><sub>STL　·　30 × 23.6 × 38 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v4_1.stl"><b>그립 시험편 V4.1</b><br><img src="../images/rotation/print-310.gif" width="100%" alt="그립 시험편 V4.1"></a><br><sub>STL　·　28 × 23.6 × 38 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v5.stl"><b>그립 시험편 V5</b></a><br><a href="../exports/coupons/rg2_grip_coupon_v5.stl"><img src="../images/rotation/print-308.gif" width="100%" alt="그립 시험편 V5"></a><br><sub>STL　·　30 × 23.6 × 38 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v4_1.stl"><b>그립 시험편 V4.1</b></a><br><a href="../exports/coupons/rg2_grip_coupon_v4_1.stl"><img src="../images/rotation/print-310.gif" width="100%" alt="그립 시험편 V4.1"></a><br><sub>STL　·　28 × 23.6 × 38 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v4.stl"><b>그립 시험편 V4</b><br><img src="../images/rotation/print-312.gif" width="100%" alt="그립 시험편 V4"></a><br><sub>STL　·　28 × 23.6 × 38 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v3.stl"><b>그립 시험편 V3</b><br><img src="../images/rotation/print-314.gif" width="100%" alt="그립 시험편 V3"></a><br><sub>STL　·　28 × 22 × 38 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v4.stl"><b>그립 시험편 V4</b></a><br><a href="../exports/coupons/rg2_grip_coupon_v4.stl"><img src="../images/rotation/print-312.gif" width="100%" alt="그립 시험편 V4"></a><br><sub>STL　·　28 × 23.6 × 38 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v3.stl"><b>그립 시험편 V3</b></a><br><a href="../exports/coupons/rg2_grip_coupon_v3.stl"><img src="../images/rotation/print-314.gif" width="100%" alt="그립 시험편 V3"></a><br><sub>STL　·　28 × 22 × 38 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v2.stl"><b>그립 시험편 V2</b><br><img src="../images/rotation/print-314.gif" width="100%" alt="그립 시험편 V2"></a><br><sub>STL　·　28 × 22 × 38 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v1.stl"><b>그립 시험편 V1</b><br><img src="../images/rotation/print-317.gif" width="100%" alt="그립 시험편 V1"></a><br><sub>STL　·　28 × 22 × 38 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v2.stl"><b>그립 시험편 V2</b></a><br><a href="../exports/coupons/rg2_grip_coupon_v2.stl"><img src="../images/rotation/print-314.gif" width="100%" alt="그립 시험편 V2"></a><br><sub>STL　·　28 × 22 × 38 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/coupons/rg2_grip_coupon_v1.stl"><b>그립 시험편 V1</b></a><br><a href="../exports/coupons/rg2_grip_coupon_v1.stl"><img src="../images/rotation/print-317.gif" width="100%" alt="그립 시험편 V1"></a><br><sub>STL　·　28 × 22 × 38 mm</sub></td>
 </tr>
 </table>

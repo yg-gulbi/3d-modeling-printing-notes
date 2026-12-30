@@ -39,3 +39,14 @@
 ## 원본 자료와 설계 기록
 
 [조립품 비교표](_overview/assembly-previews.md) · [모델 모음](_overview/model-previews.md) · [eDrawings 캡처](_overview/edrawings-captures.md) · [버전 변경 기록](../notes/version-iteration-notes.md) · [설계에서 출력까지](../notes/design-to-print-workflow.md)
+
+<details>
+<summary><b>세 가지 회전 모델과 전체 비교 이미지</b></summary>
+
+<img src="_overview/images/stl-turntable.gif" width="920" alt="보드 장착판, 이중 사이클론 3번 부품, 스프링을 각각 회전한 모습">
+
+[보드 장착판](balancing-robot/exports/public-cad/balancing_robot_board_plate.stl) · [이중 사이클론 3번](cyclone-systems/exports/stl/이중사이클론/이중_사이클론_3.STL) · [스프링](mechanical-design-exercises/exports/stl/기계설계2_2/스프링.STL)
+
+[조립품 모음](_overview/images/assembly-preview-contact-sheet.png) · [모델 모음](_overview/images/model-preview-contact-sheet.png) · [조립 캡처 모음](_overview/images/edrawings-capture-contact-sheet.png)
+
+</details>

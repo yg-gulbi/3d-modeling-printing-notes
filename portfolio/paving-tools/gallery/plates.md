@@ -12,16 +12,16 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_01_Fork.stl"><b>포크</b><br><img src="../images/rotation/print-326.gif" width="100%" alt="포크"></a><br><sub>STL　·　46 × 37.6 × 83.5 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_02_Roller_63.stl"><b>바퀴 · 내경 6.3</b><br><img src="../images/rotation/print-323.gif" width="100%" alt="바퀴 · 내경 6.3"></a><br><sub>STL　·　64 × 64 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_01_Fork.stl"><b>포크</b></a><br><a href="../exports/plates-v6/RG2V6_D64_01_Fork.stl"><img src="../images/rotation/print-326.gif" width="100%" alt="포크"></a><br><sub>STL　·　46 × 37.6 × 83.5 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_02_Roller_63.stl"><b>바퀴 · 내경 6.3</b></a><br><a href="../exports/plates-v6/RG2V6_D64_02_Roller_63.stl"><img src="../images/rotation/print-323.gif" width="100%" alt="바퀴 · 내경 6.3"></a><br><sub>STL　·　64 × 64 × 24 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_03_Roller_64.stl"><b>바퀴 · 내경 6.4</b><br><img src="../images/rotation/print-324.gif" width="100%" alt="바퀴 · 내경 6.4"></a><br><sub>STL　·　64 × 64 × 24 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_04_Roller_65.stl"><b>바퀴 · 내경 6.5</b><br><img src="../images/rotation/print-325.gif" width="100%" alt="바퀴 · 내경 6.5"></a><br><sub>STL　·　64 × 64 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_03_Roller_64.stl"><b>바퀴 · 내경 6.4</b></a><br><a href="../exports/plates-v6/RG2V6_D64_03_Roller_64.stl"><img src="../images/rotation/print-324.gif" width="100%" alt="바퀴 · 내경 6.4"></a><br><sub>STL　·　64 × 64 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_04_Roller_65.stl"><b>바퀴 · 내경 6.5</b></a><br><a href="../exports/plates-v6/RG2V6_D64_04_Roller_65.stl"><img src="../images/rotation/print-325.gif" width="100%" alt="바퀴 · 내경 6.5"></a><br><sub>STL　·　64 × 64 × 24 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_05_Dock.stl"><b>받침</b><br><img src="../images/rotation/print-327.gif" width="100%" alt="받침"></a><br><sub>STL　·　74 × 56 × 42 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_06_Pin_Keys.stl"><b>핀과 쐐기 키 3종</b><br><img src="../images/rotation/print-332.gif" width="100%" alt="핀과 쐐기 키 3종"></a><br><sub>STL　·　110.62 × 9.64 × 5.7 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_05_Dock.stl"><b>받침</b></a><br><a href="../exports/plates-v6/RG2V6_D64_05_Dock.stl"><img src="../images/rotation/print-327.gif" width="100%" alt="받침"></a><br><sub>STL　·　74 × 56 × 42 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_06_Pin_Keys.stl"><b>핀과 쐐기 키 3종</b></a><br><a href="../exports/plates-v6/RG2V6_D64_06_Pin_Keys.stl"><img src="../images/rotation/print-332.gif" width="100%" alt="핀과 쐐기 키 3종"></a><br><sub>STL　·　110.62 × 9.64 × 5.7 mm</sub></td>
 </tr>
 </table>
 
@@ -31,8 +31,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_P1_Fork_Pin_Keys.stl"><b>두 판 중 1 · 포크와 핀, 키</b><br><img src="../images/rotation/print-330.gif" width="100%" alt="두 판 중 1 · 포크와 핀, 키"></a><br><sub>STL　·　110.62 × 66.62 × 83.5 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_P2_Rollers_Dock.stl"><b>두 판 중 2 · 바퀴와 받침</b><br><img src="../images/rotation/print-331.gif" width="100%" alt="두 판 중 2 · 바퀴와 받침"></a><br><sub>STL　·　150 × 140 × 42 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_P1_Fork_Pin_Keys.stl"><b>두 판 중 1 · 포크와 핀, 키</b></a><br><a href="../exports/plates-v6/RG2V6_D64_P1_Fork_Pin_Keys.stl"><img src="../images/rotation/print-330.gif" width="100%" alt="두 판 중 1 · 포크와 핀, 키"></a><br><sub>STL　·　110.62 × 66.62 × 83.5 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v6/RG2V6_D64_P2_Rollers_Dock.stl"><b>두 판 중 2 · 바퀴와 받침</b></a><br><a href="../exports/plates-v6/RG2V6_D64_P2_Rollers_Dock.stl"><img src="../images/rotation/print-331.gif" width="100%" alt="두 판 중 2 · 바퀴와 받침"></a><br><sub>STL　·　150 × 140 × 42 mm</sub></td>
 </tr>
 </table>
 
@@ -40,8 +40,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v5/RG2V5_D48_P1_Fork_Pin_Keys.stl"><b>두 판 중 1 · 포크와 핀, 키</b><br><img src="../images/rotation/print-343.gif" width="100%" alt="두 판 중 1 · 포크와 핀, 키"></a><br><sub>STL　·　110.62 × 66.62 × 75.5 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v5/RG2V5_D48_P2_Rollers_Dock.stl"><b>두 판 중 2 · 바퀴와 받침</b><br><img src="../images/rotation/print-344.gif" width="100%" alt="두 판 중 2 · 바퀴와 받침"></a><br><sub>STL　·　135 × 116 × 34 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v5/RG2V5_D48_P1_Fork_Pin_Keys.stl"><b>두 판 중 1 · 포크와 핀, 키</b></a><br><a href="../exports/plates-v5/RG2V5_D48_P1_Fork_Pin_Keys.stl"><img src="../images/rotation/print-343.gif" width="100%" alt="두 판 중 1 · 포크와 핀, 키"></a><br><sub>STL　·　110.62 × 66.62 × 75.5 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v5/RG2V5_D48_P2_Rollers_Dock.stl"><b>두 판 중 2 · 바퀴와 받침</b></a><br><a href="../exports/plates-v5/RG2V5_D48_P2_Rollers_Dock.stl"><img src="../images/rotation/print-344.gif" width="100%" alt="두 판 중 2 · 바퀴와 받침"></a><br><sub>STL　·　135 × 116 × 34 mm</sub></td>
 </tr>
 </table>
 
@@ -51,12 +51,12 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_A_Fork.stl"><b>포크</b><br><img src="../images/rotation/print-351.gif" width="100%" alt="포크"></a><br><sub>STL　·　46 × 37.6 × 67.5 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_B_Pin_Keys_SML.stl"><b>핀과 쐐기 키 3종</b><br><img src="../images/rotation/print-355.gif" width="100%" alt="핀과 쐐기 키 3종"></a><br><sub>STL　·　60.5 × 29.82 × 5.7 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_A_Fork.stl"><b>포크</b></a><br><a href="../exports/plates-v4/RG2V4_A_Fork.stl"><img src="../images/rotation/print-351.gif" width="100%" alt="포크"></a><br><sub>STL　·　46 × 37.6 × 67.5 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_B_Pin_Keys_SML.stl"><b>핀과 쐐기 키 3종</b></a><br><a href="../exports/plates-v4/RG2V4_B_Pin_Keys_SML.stl"><img src="../images/rotation/print-355.gif" width="100%" alt="핀과 쐐기 키 3종"></a><br><sub>STL　·　60.5 × 29.82 × 5.7 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_C_Rollers_63_64_65.stl"><b>바퀴 3종</b><br><img src="../images/rotation/print-356.gif" width="100%" alt="바퀴 3종"></a><br><sub>STL　·　120 × 32 × 24 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_D_Dock.stl"><b>받침</b><br><img src="../images/rotation/print-352.gif" width="100%" alt="받침"></a><br><sub>STL　·　74 × 56 × 47 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_C_Rollers_63_64_65.stl"><b>바퀴 3종</b></a><br><a href="../exports/plates-v4/RG2V4_C_Rollers_63_64_65.stl"><img src="../images/rotation/print-356.gif" width="100%" alt="바퀴 3종"></a><br><sub>STL　·　120 × 32 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_D_Dock.stl"><b>받침</b></a><br><a href="../exports/plates-v4/RG2V4_D_Dock.stl"><img src="../images/rotation/print-352.gif" width="100%" alt="받침"></a><br><sub>STL　·　74 × 56 × 47 mm</sub></td>
 </tr>
 </table>
 
@@ -64,8 +64,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_P1_Dock_Fork.stl"><b>두 판 중 1 · 받침과 포크</b><br><img src="../images/rotation/print-357.gif" width="100%" alt="두 판 중 1 · 받침과 포크"></a><br><sub>STL　·　144 × 56 × 67.5 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_P2_Rollers_Keys_Pin.stl"><b>두 판 중 2 · 바퀴와 키, 핀</b><br><img src="../images/rotation/print-358.gif" width="100%" alt="두 판 중 2 · 바퀴와 키, 핀"></a><br><sub>STL　·　120 × 54.82 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_P1_Dock_Fork.stl"><b>두 판 중 1 · 받침과 포크</b></a><br><a href="../exports/plates-v4/RG2V4_P1_Dock_Fork.stl"><img src="../images/rotation/print-357.gif" width="100%" alt="두 판 중 1 · 받침과 포크"></a><br><sub>STL　·　144 × 56 × 67.5 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v4/RG2V4_P2_Rollers_Keys_Pin.stl"><b>두 판 중 2 · 바퀴와 키, 핀</b></a><br><a href="../exports/plates-v4/RG2V4_P2_Rollers_Keys_Pin.stl"><img src="../images/rotation/print-358.gif" width="100%" alt="두 판 중 2 · 바퀴와 키, 핀"></a><br><sub>STL　·　120 × 54.82 × 24 mm</sub></td>
 </tr>
 </table>
 
@@ -73,12 +73,12 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v2/RG2_A_Fork.stl"><b>포크</b><br><img src="../images/rotation/print-374.gif" width="100%" alt="포크"></a><br><sub>STL　·　40 × 31.1 × 64.55 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v2/RG2_B_Pin_Gate.stl"><b>핀과 잠금판</b><br><img src="../images/rotation/print-376.gif" width="100%" alt="핀과 잠금판"></a><br><sub>STL　·　27.3 × 35.2 × 7.5 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v2/RG2_A_Fork.stl"><b>포크</b></a><br><a href="../exports/plates-v2/RG2_A_Fork.stl"><img src="../images/rotation/print-374.gif" width="100%" alt="포크"></a><br><sub>STL　·　40 × 31.1 × 64.55 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v2/RG2_B_Pin_Gate.stl"><b>핀과 잠금판</b></a><br><a href="../exports/plates-v2/RG2_B_Pin_Gate.stl"><img src="../images/rotation/print-376.gif" width="100%" alt="핀과 잠금판"></a><br><sub>STL　·　27.3 × 35.2 × 7.5 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v2/RG2_C_Rollers_63_64_65.stl"><b>바퀴 3종</b><br><img src="../images/rotation/print-377.gif" width="100%" alt="바퀴 3종"></a><br><sub>STL　·　90 × 24 × 14 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/plates-v2/RG2_D_Dock.stl"><b>받침</b><br><img src="../images/rotation/print-375.gif" width="100%" alt="받침"></a><br><sub>STL　·　64 × 54 × 39 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v2/RG2_C_Rollers_63_64_65.stl"><b>바퀴 3종</b></a><br><a href="../exports/plates-v2/RG2_C_Rollers_63_64_65.stl"><img src="../images/rotation/print-377.gif" width="100%" alt="바퀴 3종"></a><br><sub>STL　·　90 × 24 × 14 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/plates-v2/RG2_D_Dock.stl"><b>받침</b></a><br><a href="../exports/plates-v2/RG2_D_Dock.stl"><img src="../images/rotation/print-375.gif" width="100%" alt="받침"></a><br><sub>STL　·　64 × 54 × 39 mm</sub></td>
 </tr>
 </table>
 

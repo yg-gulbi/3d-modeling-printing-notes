@@ -6,8 +6,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="images/v1.png"><b>V1 · 지름 24 mm</b><br><img src="images/v1.png" width="100%" alt="V1 · 지름 24 mm"></a><br><sub>설계 조립도 · 공과 컵 사이 한쪽 8 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="images/v2.png"><b>V2 · 지름 38 mm</b><br><img src="images/v2.png" width="100%" alt="V2 · 지름 38 mm"></a><br><sub>설계 조립도 · 공과 컵 사이 한쪽 1 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="images/v1.png"><b>V1 · 지름 24 mm</b></a><br><a href="images/v1.png"><img src="images/v1.png" width="100%" alt="V1 · 지름 24 mm"></a><br><sub>설계 조립도 · 공과 컵 사이 한쪽 8 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="images/v2.png"><b>V2 · 지름 38 mm</b></a><br><a href="images/v2.png"><img src="images/v2.png" width="100%" alt="V2 · 지름 38 mm"></a><br><sub>설계 조립도 · 공과 컵 사이 한쪽 1 mm</sub></td>
 </tr>
 </table>
 
@@ -21,11 +21,11 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="exports/pendulum-v2/ball_38.stl"><b>Ø38 공</b><br><img src="images/rotation/print-302.gif" width="100%" alt="Ø38 공"></a><br><sub>STL　·　38 × 37.99 × 36.93 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="exports/pendulum-v2/goal_cup.stl"><b>골인 컵</b><br><img src="images/rotation/print-303.gif" width="100%" alt="골인 컵"></a><br><sub>STL　·　56 × 55.99 × 29 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="exports/pendulum-v2/ball_38.stl"><b>Ø38 공</b></a><br><a href="exports/pendulum-v2/ball_38.stl"><img src="images/rotation/print-302.gif" width="100%" alt="Ø38 공"></a><br><sub>STL　·　38 × 37.99 × 36.93 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="exports/pendulum-v2/goal_cup.stl"><b>골인 컵</b></a><br><a href="exports/pendulum-v2/goal_cup.stl"><img src="images/rotation/print-303.gif" width="100%" alt="골인 컵"></a><br><sub>STL　·　56 × 55.99 × 29 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="exports/pendulum-v2/rg2_handle.stl"><b>RG2 손잡이</b><br><img src="images/rotation/print-304.gif" width="100%" alt="RG2 손잡이"></a><br><sub>STL　·　28 × 22 × 38 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="exports/pendulum-v2/rg2_handle.stl"><b>RG2 손잡이</b></a><br><a href="exports/pendulum-v2/rg2_handle.stl"><img src="images/rotation/print-304.gif" width="100%" alt="RG2 손잡이"></a><br><sub>STL　·　28 × 22 × 38 mm</sub></td>
 <td></td>
 </tr>
 </table>
@@ -36,11 +36,11 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="exports/pendulum-v1/ball_24.stl"><b>Ø24 공</b><br><img src="images/rotation/print-305.gif" width="100%" alt="Ø24 공"></a><br><sub>STL　·　24 × 23.99 × 22.89 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="exports/pendulum-v1/goal_cup.stl"><b>골인 컵</b><br><img src="images/rotation/print-306.gif" width="100%" alt="골인 컵"></a><br><sub>STL　·　56 × 55.99 × 21 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="exports/pendulum-v1/ball_24.stl"><b>Ø24 공</b></a><br><a href="exports/pendulum-v1/ball_24.stl"><img src="images/rotation/print-305.gif" width="100%" alt="Ø24 공"></a><br><sub>STL　·　24 × 23.99 × 22.89 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="exports/pendulum-v1/goal_cup.stl"><b>골인 컵</b></a><br><a href="exports/pendulum-v1/goal_cup.stl"><img src="images/rotation/print-306.gif" width="100%" alt="골인 컵"></a><br><sub>STL　·　56 × 55.99 × 21 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="exports/pendulum-v1/rg2_handle.stl"><b>RG2 손잡이</b><br><img src="images/rotation/print-304.gif" width="100%" alt="RG2 손잡이"></a><br><sub>STL　·　28 × 22 × 38 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="exports/pendulum-v1/rg2_handle.stl"><b>RG2 손잡이</b></a><br><a href="exports/pendulum-v1/rg2_handle.stl"><img src="images/rotation/print-304.gif" width="100%" alt="RG2 손잡이"></a><br><sub>STL　·　28 × 22 × 38 mm</sub></td>
 <td></td>
 </tr>
 </table>

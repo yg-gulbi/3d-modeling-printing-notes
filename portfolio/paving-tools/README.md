@@ -6,8 +6,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="gallery/scrapers.md"><b>스크래퍼로 골재 쓸기</b><br><img src="images/sweep.gif" width="100%" alt="스크래퍼로 골재 쓸기"></a><br><sub>현장 촬영 · 날과 손잡이 보기</sub></td>
-<td align="center" valign="top" width="50%"><a href="gallery/roller-v6.md"><b>롤러로 단차 검사</b><br><img src="images/roller.gif" width="100%" alt="롤러로 단차 검사"></a><br><sub>현장 촬영 · 바퀴와 포크 보기</sub></td>
+<td align="center" valign="top" width="50%"><a href="gallery/scrapers.md"><b>스크래퍼로 골재 쓸기</b></a><br><a href="gallery/scrapers.md"><img src="images/sweep.gif" width="100%" alt="스크래퍼로 골재 쓸기"></a><br><sub>현장 촬영 · 날과 손잡이 보기</sub></td>
+<td align="center" valign="top" width="50%"><a href="gallery/roller-v6.md"><b>롤러로 단차 검사</b></a><br><a href="gallery/roller-v6.md"><img src="images/roller.gif" width="100%" alt="롤러로 단차 검사"></a><br><sub>현장 촬영 · 바퀴와 포크 보기</sub></td>
 </tr>
 </table>
 
@@ -19,8 +19,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="images/docks.jpg"><b>작업판 옆의 두 받침</b><br><img src="images/docks.jpg" width="100%" alt="작업판 옆의 두 받침"></a><br><sub>실물 · 공구 거치 위치</sub></td>
-<td align="center" valign="top" width="50%"><a href="images/exploded.png"><b>롤러 조립 순서</b><br><img src="images/exploded.png" width="100%" alt="롤러 조립 순서"></a><br><sub>CAD · 포크, 축, 바퀴와 키</sub></td>
+<td align="center" valign="top" width="50%"><a href="images/docks.jpg"><b>작업판 옆의 두 받침</b></a><br><a href="images/docks.jpg"><img src="images/docks.jpg" width="100%" alt="작업판 옆의 두 받침"></a><br><sub>실물 · 공구 거치 위치</sub></td>
+<td align="center" valign="top" width="50%"><a href="images/exploded.png"><b>롤러 조립 순서</b></a><br><a href="images/exploded.png"><img src="images/exploded.png" width="100%" alt="롤러 조립 순서"></a><br><sub>CAD · 포크, 축, 바퀴와 키</sub></td>
 </tr>
 </table>
 

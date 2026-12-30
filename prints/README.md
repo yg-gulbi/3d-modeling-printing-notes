@@ -2,9 +2,7 @@
 
 # 3D 프린팅 제작 기록
 
-**실물 제작 4개 프로젝트와 출력용으로 설계한 부품을 모았습니다.**
-
-[실물 제작](#실물-제작)　·　[출력 설계](#출력-설계)　·　[STL 목록](#stl-목록)　·　[전체 포트폴리오](../README.md)
+[실물 제작](#실물-제작) · [출력 설계](#출력-설계) · [STL 목록](#stl-목록) · [전체 작품](../README.md)
 
 </div>
 
@@ -12,12 +10,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../portfolio/paving-tools/README.md"><b>협동로봇 공구</b><br><img src="../portfolio/paving-tools/images/roller.gif" width="100%" alt="협동로봇 공구"></a><br><sub>측정 롤러 · 스크래퍼 · 공구 받침</sub></td>
-<td align="center" valign="top" width="50%"><a href="../portfolio/balancing-robot/README.md"><b>밸런싱 로봇</b><br><img src="../portfolio/balancing-robot/images/balancing-robot/hallway.gif" width="100%" alt="밸런싱 로봇"></a><br><sub>본체 · 카메라 헤드 · 센서 케이스</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%"><a href="../portfolio/intelligent-chair/README.md"><b>스마트 의자</b><br><img src="../portfolio/intelligent-chair/images/build/chair-big.jpg" width="100%" alt="스마트 의자"></a><br><sub>센서 배치용 축소 모형과 실물 크기 본체</sub></td>
-<td align="center" valign="top" width="50%"><a href="../portfolio/passing-elevator/README.md"><b>패싱 엘리베이터</b><br><img src="../portfolio/passing-elevator/images/views/passing.gif" width="100%" alt="패싱 엘리베이터"></a><br><sub>캐빈 · 바닥 · 연결부 · 이송 축　/　실물 6배속</sub></td>
+<td width="50%" align="center" valign="middle"><a href="../portfolio/paving-tools/README.md"><img src="../portfolio/paving-tools/images/roller.gif" width="100%" alt="보도블록 위를 굴려 단차를 측정하는 실물 롤러"></a><br><a href="../portfolio/paving-tools/README.md"><b>측정 롤러</b></a><br><sub>블록 높이 검사</sub></td>
+<td width="50%" align="center" valign="middle"><a href="../portfolio/paving-tools/gallery/roller-v6.md"><img src="../portfolio/paving-tools/images/exploded.png" width="68%" alt="측정 롤러의 바퀴와 핀, 키와 포크 분해도"></a><br><a href="../portfolio/paving-tools/gallery/roller-v6.md"><b>롤러 V6</b></a><br><sub>포크와 바퀴 조립</sub></td>
 </tr>
 </table>
 
@@ -38,8 +32,8 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../portfolio/pendulum/README.md"><b>진자 미로</b><br><img src="../portfolio/pendulum/images/rotation/print-303.gif" width="100%" alt="진자 미로"></a><br><sub>V1·V2 공, 골인 컵과 공용 손잡이</sub></td>
-<td align="center" valign="top" width="50%"><a href="../portfolio/camera-guard/README.md"><b>손목 카메라 보호대</b><br><img src="../portfolio/camera-guard/images/rotation/print-301.gif" width="100%" alt="손목 카메라 보호대"></a><br><sub>D435i 전면부와 체결 구멍</sub></td>
+<td width="50%" align="center" valign="middle"><a href="../portfolio/pendulum/README.md"><img src="../portfolio/pendulum/images/rotation/print-302.gif" width="100%" alt="진자 손잡이 아래 매다는 지름 38 mm 공"></a><br><a href="../portfolio/pendulum/README.md"><b>진자 미로</b></a><br><sub>공과 컵의 간격</sub></td>
+<td width="50%" align="center" valign="middle"><a href="../portfolio/camera-guard/README.md"><img src="../portfolio/camera-guard/images/rotation/print-301.gif" width="100%" alt="양옆이 열린 D435i 보호대"></a><br><a href="../portfolio/camera-guard/README.md"><b>손목 카메라 보호대</b></a><br><sub>전면 보호 턱</sub></td>
 </tr>
 </table>
 

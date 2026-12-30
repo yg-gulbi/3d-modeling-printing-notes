@@ -10,11 +10,11 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/clip.stl"><b>잠금 클립</b><br><img src="../images/rotation/print-378.gif" width="100%" alt="잠금 클립"></a><br><sub>STL　·　8 × 1.5 × 7.4 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/fork.stl"><b>그립 포크</b><br><img src="../images/rotation/print-379.gif" width="100%" alt="그립 포크"></a><br><sub>STL　·　30 × 23.6 × 63.1 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/clip.stl"><b>잠금 클립</b></a><br><a href="../exports/roller-v1/clip.stl"><img src="../images/rotation/print-378.gif" width="100%" alt="잠금 클립"></a><br><sub>STL　·　8 × 1.5 × 7.4 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/fork.stl"><b>그립 포크</b></a><br><a href="../exports/roller-v1/fork.stl"><img src="../images/rotation/print-379.gif" width="100%" alt="그립 포크"></a><br><sub>STL　·　30 × 23.6 × 63.1 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/pin.stl"><b>핀</b><br><img src="../images/rotation/print-380.gif" width="100%" alt="핀"></a><br><sub>STL　·　7.6 × 29 × 6.4 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/pin.stl"><b>핀</b></a><br><a href="../exports/roller-v1/pin.stl"><img src="../images/rotation/print-380.gif" width="100%" alt="핀"></a><br><sub>STL　·　7.6 × 29 × 6.4 mm</sub></td>
 <td></td>
 </tr>
 </table>
@@ -23,11 +23,11 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/roller42.stl"><b>바퀴 · 내경 4.2</b><br><img src="../images/rotation/print-381.gif" width="100%" alt="바퀴 · 내경 4.2"></a><br><sub>STL　·　24 × 14 × 24 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/roller43.stl"><b>바퀴 · 내경 4.3</b><br><img src="../images/rotation/print-382.gif" width="100%" alt="바퀴 · 내경 4.3"></a><br><sub>STL　·　24 × 14 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/roller42.stl"><b>바퀴 · 내경 4.2</b></a><br><a href="../exports/roller-v1/roller42.stl"><img src="../images/rotation/print-381.gif" width="100%" alt="바퀴 · 내경 4.2"></a><br><sub>STL　·　24 × 14 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/roller43.stl"><b>바퀴 · 내경 4.3</b></a><br><a href="../exports/roller-v1/roller43.stl"><img src="../images/rotation/print-382.gif" width="100%" alt="바퀴 · 내경 4.3"></a><br><sub>STL　·　24 × 14 × 24 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/roller44.stl"><b>바퀴 · 내경 4.4</b><br><img src="../images/rotation/print-383.gif" width="100%" alt="바퀴 · 내경 4.4"></a><br><sub>STL　·　24 × 14 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v1/roller44.stl"><b>바퀴 · 내경 4.4</b></a><br><a href="../exports/roller-v1/roller44.stl"><img src="../images/rotation/print-383.gif" width="100%" alt="바퀴 · 내경 4.4"></a><br><sub>STL　·　24 × 14 × 24 mm</sub></td>
 <td></td>
 </tr>
 </table>

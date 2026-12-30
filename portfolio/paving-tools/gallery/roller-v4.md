@@ -12,12 +12,12 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/01_pin_horizontal.stl"><b>핀</b><br><img src="../images/rotation/print-346.gif" width="100%" alt="핀"></a><br><sub>STL　·　32.75 × 6 × 5.7 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/02_inset_key.stl"><b>매립 쐐기 키</b><br><img src="../images/rotation/print-347.gif" width="100%" alt="매립 쐐기 키"></a><br><sub>STL　·　12.5 × 9.44 × 2.26 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/01_pin_horizontal.stl"><b>핀</b></a><br><a href="../exports/roller-v4/01_pin_horizontal.stl"><img src="../images/rotation/print-346.gif" width="100%" alt="핀"></a><br><sub>STL　·　32.75 × 6 × 5.7 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/02_inset_key.stl"><b>매립 쐐기 키</b></a><br><a href="../exports/roller-v4/02_inset_key.stl"><img src="../images/rotation/print-347.gif" width="100%" alt="매립 쐐기 키"></a><br><sub>STL　·　12.5 × 9.44 × 2.26 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/04_grip_fork.stl"><b>그립 포크</b><br><img src="../images/rotation/print-351.gif" width="100%" alt="그립 포크"></a><br><sub>STL　·　46 × 37.6 × 67.5 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/05_stand.stl"><b>롤러 받침</b><br><img src="../images/rotation/print-352.gif" width="100%" alt="롤러 받침"></a><br><sub>STL　·　74 × 56 × 47 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/04_grip_fork.stl"><b>그립 포크</b></a><br><a href="../exports/roller-v4/04_grip_fork.stl"><img src="../images/rotation/print-351.gif" width="100%" alt="그립 포크"></a><br><sub>STL　·　46 × 37.6 × 67.5 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/05_stand.stl"><b>롤러 받침</b></a><br><a href="../exports/roller-v4/05_stand.stl"><img src="../images/rotation/print-352.gif" width="100%" alt="롤러 받침"></a><br><sub>STL　·　74 × 56 × 47 mm</sub></td>
 </tr>
 </table>
 
@@ -25,11 +25,11 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/03_roller_6p3.stl"><b>바퀴 · 내경 6.3</b><br><img src="../images/rotation/print-348.gif" width="100%" alt="바퀴 · 내경 6.3"></a><br><sub>STL　·　32 × 32 × 24 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/03_roller_6p4.stl"><b>바퀴 · 내경 6.4</b><br><img src="../images/rotation/print-349.gif" width="100%" alt="바퀴 · 내경 6.4"></a><br><sub>STL　·　32 × 32 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/03_roller_6p3.stl"><b>바퀴 · 내경 6.3</b></a><br><a href="../exports/roller-v4/03_roller_6p3.stl"><img src="../images/rotation/print-348.gif" width="100%" alt="바퀴 · 내경 6.3"></a><br><sub>STL　·　32 × 32 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/03_roller_6p4.stl"><b>바퀴 · 내경 6.4</b></a><br><a href="../exports/roller-v4/03_roller_6p4.stl"><img src="../images/rotation/print-349.gif" width="100%" alt="바퀴 · 내경 6.4"></a><br><sub>STL　·　32 × 32 × 24 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/03_roller_6p5.stl"><b>바퀴 · 내경 6.5</b><br><img src="../images/rotation/print-350.gif" width="100%" alt="바퀴 · 내경 6.5"></a><br><sub>STL　·　32 × 32 × 24 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/03_roller_6p5.stl"><b>바퀴 · 내경 6.5</b></a><br><a href="../exports/roller-v4/03_roller_6p5.stl"><img src="../images/rotation/print-350.gif" width="100%" alt="바퀴 · 내경 6.5"></a><br><sub>STL　·　32 × 32 × 24 mm</sub></td>
 <td></td>
 </tr>
 </table>
@@ -38,12 +38,12 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/00a_bore_test_6p3_6p4_6p5.stl"><b>축 구멍 시험편</b><br><img src="../images/rotation/print-319.gif" width="100%" alt="축 구멍 시험편"></a><br><sub>STL　·　36 × 12 × 6.8 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/00b_gate_test.stl"><b>잠금부 시험편</b><br><img src="../images/rotation/print-345.gif" width="100%" alt="잠금부 시험편"></a><br><sub>STL　·　19.44 × 6.3 × 14.5 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/00a_bore_test_6p3_6p4_6p5.stl"><b>축 구멍 시험편</b></a><br><a href="../exports/roller-v4/00a_bore_test_6p3_6p4_6p5.stl"><img src="../images/rotation/print-319.gif" width="100%" alt="축 구멍 시험편"></a><br><sub>STL　·　36 × 12 × 6.8 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/00b_gate_test.stl"><b>잠금부 시험편</b></a><br><a href="../exports/roller-v4/00b_gate_test.stl"><img src="../images/rotation/print-345.gif" width="100%" alt="잠금부 시험편"></a><br><sub>STL　·　19.44 × 6.3 × 14.5 mm</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/test_key_large.stl"><b>큰 키</b><br><img src="../images/rotation/print-353.gif" width="100%" alt="큰 키"></a><br><sub>STL　·　12.5 × 9.64 × 2.26 mm</sub></td>
-<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/test_key_small.stl"><b>작은 키</b><br><img src="../images/rotation/print-354.gif" width="100%" alt="작은 키"></a><br><sub>STL　·　12.5 × 9.24 × 2.26 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/test_key_large.stl"><b>큰 키</b></a><br><a href="../exports/roller-v4/test_key_large.stl"><img src="../images/rotation/print-353.gif" width="100%" alt="큰 키"></a><br><sub>STL　·　12.5 × 9.64 × 2.26 mm</sub></td>
+<td align="center" valign="top" width="50%"><a href="../exports/roller-v4/test_key_small.stl"><b>작은 키</b></a><br><a href="../exports/roller-v4/test_key_small.stl"><img src="../images/rotation/print-354.gif" width="100%" alt="작은 키"></a><br><sub>STL　·　12.5 × 9.24 × 2.26 mm</sub></td>
 </tr>
 </table>
 

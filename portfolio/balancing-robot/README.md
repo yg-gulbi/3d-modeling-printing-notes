@@ -20,8 +20,8 @@ CATIA로 본체와 카메라 헤드, 센서 케이스를 설계하고 출력해 
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="images/balancing-robot/hallway.gif"><b>복도 주행</b><br><img src="images/balancing-robot/hallway.gif" width="100%" alt="복도 주행"></a><br><sub>실물 · 직선 주행</sub></td>
-<td align="center" valign="top" width="50%"><a href="images/balancing-robot/course.gif"><b>장애물 주행</b><br><img src="images/balancing-robot/course.gif" width="100%" alt="장애물 주행"></a><br><sub>실물 · 방향 전환</sub></td>
+<td align="center" valign="top" width="50%"><a href="images/balancing-robot/hallway.gif"><b>복도 주행</b></a><br><a href="images/balancing-robot/hallway.gif"><img src="images/balancing-robot/hallway.gif" width="65%" alt="복도 주행"></a><br><sub>실물 · 직선 주행</sub></td>
+<td align="center" valign="top" width="50%"><a href="images/balancing-robot/course.gif"><b>장애물 주행</b></a><br><a href="images/balancing-robot/course.gif"><img src="images/balancing-robot/course.gif" width="59%" alt="장애물 주행"></a><br><sub>실물 · 방향 전환</sub></td>
 </tr>
 </table>
 
