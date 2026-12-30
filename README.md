@@ -19,6 +19,8 @@
 
 그림을 누르면 설계 이유와 부품별 미리보기, 원본 파일을 볼 수 있습니다.
 
+**전체 모델 검색**　[저장소 ZIP](https://github.com/yg-gulbi/3d-modeling-printing-notes/archive/refs/heads/main.zip)을 풀고 `gallery.html`을 열면 프로젝트·부품명·파일 형식으로 검색하고 모델을 확대할 수 있습니다.
+
 <table>
 <tr>
 <td align="center" valign="top" width="50%"><a href="portfolio/balancing-robot/README.md"><b>2륜 밸런싱 로봇</b></a><br><a href="portfolio/balancing-robot/README.md"><img src="portfolio/balancing-robot/images/views/balancing-robot-v4.gif" width="100%" alt="2륜 밸런싱 로봇 · 센서 헤드와 전장 배치"></a><br><sub>센서 헤드와 전장 배치</sub></td>
@@ -75,7 +77,10 @@
 git clone https://github.com/yg-gulbi/3d-modeling-printing-notes.git
 cd 3d-modeling-printing-notes
 ls portfolio/
+xdg-open gallery.html
 ```
+
+Windows와 macOS에서는 마지막 명령 대신 `gallery.html`을 브라우저에서 엽니다.
 
 1. 프로젝트의 `README.md`에서 설계 목적과 조립 모습을 확인합니다.
 2. `cad.md`에서 형상과 파일 이름을 대조합니다. 원본 조립품은 `assemblies/`, 참조 부품은 `parts/source-cad/`에 있습니다.
