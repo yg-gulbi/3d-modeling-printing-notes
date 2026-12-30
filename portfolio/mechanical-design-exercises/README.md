@@ -17,7 +17,7 @@
 
 스프링 단면과 대체 형상을 비교하고, 판을 잡는 구조와 팔의 크기를 바꿨습니다. 파일명에 표시된 배율과 버전은 각 원본의 구분을 따릅니다. 공차 시험편의 모델만으로 실제 출력 후의 끼워맞춤을 판단할 수 없습니다.
 
-[스프링 설계 이미지](images/previews/mechanical-design-spring.png) · [너트·볼트 시험 CAD](parts/source-cad/너트볼트공차Test/) · [미세먼지 신호등의 개폐 구조](../dust-signal-light/)
+[스프링 설계 이미지](images/previews/mechanical-design-spring.png) · [너트·볼트 시험 CAD](parts/source-cad/너트볼트공차Test/) · [누름식 고정장치 설계안 2종](../dust-signal-light/)
 
 ## 부품별 회전 보기
 

@@ -1,5 +1,23 @@
 # main 작업 기록
 
+## 2026-12-30 · 누름식 고정장치와 왕복기관 전체 조립
+
+기준은 공개판 `8142edf`와 로컬판 `0d70f18`이다. 원본의 파일명, 상대 경로, 조립 참조는 유지한다.
+
+| 파일 | 변경 전 → 변경 후 | 이유와 같이 반영할 자료 |
+|---|---|---|
+| `README.md` | 신호등·미세먼지 표시 → 푸시 래치·눌러서 고정. 회전축 1 단품 → 왕복기관 전체 조립 시뮬레이션 | 설계자가 설명한 고정 기능과 왕복 운동을 첫 화면에 표시한다. 왕복기관의 그림과 제목은 모두 `portfolio/utility-and-mechanism-models/gallery/engine.md`로 연결한다. |
+| `portfolio/dust-signal-light/README.md`, `cad.md` | 본체와 열림 동작 중심 → 판을 눌러 고정하는 두 설계안 비교. 본체 초기안은 접힌 참고 자료로 이동 | 중앙 스프링 1개와 좌우 스프링 2개를 비교한다. 같은 경로 아래 `images/views/dust-signal-light-solution-1.gif`와 `-2.gif`의 제목을 각각 ‘눌러서 고정하는 장치 · 설계안 1’과 ‘설계안 2’로 수정한다. 기존 분해도와 조립 화면 4장 및 CAD 41개를 유지한다. |
+| `portfolio/README.md`, `prints/README.md`, `portfolio/mechanical-design-exercises/README.md`, `notes/version-iteration-notes.md` | 신호등 개폐 또는 잠금 방식 추정 → 누름식 고정장치. 프로젝트 목록의 회전 GIF 링크 → 왕복기관 조립 예시 | 목록, 부품 페이지와 설계 이력에서 기능을 일관되게 설명한다. 본체와 원본명은 보존한다. |
+| `portfolio/utility-and-mechanism-models/README.md`와 `gallery/engine.md` | 회전축 단품과 부품별 GIF 4개 → 조립 예시를 먼저 표시하고 짧은 암, 긴 암, 두 회전축은 각각 유지 | 같은 폴더의 `images/views/reciprocating-assembly.gif`를 함께 옮긴다. `images/rotation/utility-183-shaft-1.gif`는 단품으로 유지한다. |
+| `gallery.html`, `docs/branches/model-previews.csv` | 검색 588 → 589항목, 고유 이미지 556 → 557개, 조립·시연 13 → 14개 | 누름식 고정장치로 분류명과 설계안 제목을 수정한다. CAD 41개와 캡처 6개의 분류, 캡처 GIF 해시, 암 명칭을 갱신하고 아래 세 원본과 조립 GIF의 대응을 추가한다. |
+
+### 왕복기관 운동 예시 재현
+
+`portfolio/utility-and-mechanism-models/exports/stl/왕복운동기관/` 아래 `왕복기관_회전운동축_1.STL`, `왕복기관_회전운동축_2.STL`, `왕복기관_암_2.STL`을 썼다. 축 2 기준으로 축 1을 Z 방향으로 30 mm 옮기고 긴 암의 바닥을 Z 35.25 mm에 맞춘다. 중심 (15, 15)에서 편심 거리 30 mm로 두 축을 함께 돌린다. 암 구멍 간격은 약 150.0675 mm다. 작은 구멍 중심의 Y를 15 mm로 두고 X를 편심핀 X + √(150.0675² − (편심핀 Y − 15)²)로 정했다. 45°에서 시작해 프레임당 4.5°씩 회전한다. 576 × 504, 80프레임, 20 fps로 4초마다 반복한다.
+
+조립 원본과 직선 가이드가 없어 이 배치는 하나의 운동 예시다. 짧은 암은 별도 모델로 유지한다. 두 암의 합계 두께는 9 mm로 핀의 유효 폭 5 mm보다 크다. 오각 결합부도 STL 단면상 면당 약 0.0016 mm 겹치므로 실제 조립이나 작동을 검증한 자료로 취급하지 않는다.
+
 ## 2026-12-30 · 실물과 모델 비교, GitHub GIF 표시 수정
 
 기준은 공개판 `d0f8862`와 오프라인 사본 `ae0855e`다. GitHub에서 제목과 GIF를 한 링크로 감싼 13개 문서의 GIF 111곳이 표시되지 않았다. 브라우저에서 이미지가 로드된 경우에도 표시 크기는 0이었다. 제목과 이미지의 링크를 분리해 GIF가 독립적으로 재생되도록 했다.

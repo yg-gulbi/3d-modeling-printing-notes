@@ -1,6 +1,6 @@
-[전체 프로젝트](../../README.md)　/　[미세먼지 신호등](README.md)
+[전체 프로젝트](../../README.md)　/　[누름식 고정장치](README.md)
 
-# 미세먼지 신호등 원본 CAD
+# 누름식 고정장치와 본체 원본 CAD
 
 [조립품 6개](#조립품) · [부품 35개](#부품)
 
@@ -8,21 +8,21 @@
 
 ## 조립품
 
-### [미세먼지신호등](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1)
+### [관련 설계 · 미세먼지 신호등 본체](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1)
 
 | 미리보기 | 원본 파일 | 형식 |
 |:--:|---|---|
 | <a href="images/cad/sw-052.png"><img src="images/cad/sw-052.png" width="126" alt="미세먼지신호등 내장 미리보기"></a> | [미세먼지신호등](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1.SLDASM) | `SLDASM` |
 | <a href="images/cad/sw-053.png"><img src="images/cad/sw-053.png" width="126" alt="미세먼지신호등_내부기둥45도버전 내장 미리보기"></a> | [미세먼지신호등_내부기둥45도버전](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1_%EB%82%B4%EB%B6%80%EA%B8%B0%EB%91%A545%EB%8F%84%EB%B2%84%EC%A0%84.SLDASM) | `SLDASM` |
 
-### [미세먼지신호등 솔루션1](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1%20%EC%86%94%EB%A3%A8%EC%85%981)
+### [누름식 고정장치 · 설계안 1](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1%20%EC%86%94%EB%A3%A8%EC%85%981)
 
 | 미리보기 | 원본 파일 | 형식 |
 |:--:|---|---|
 | <a href="images/cad/sw-054.png"><img src="images/cad/sw-054.png" width="126" alt="이름 없는 조립품 내장 미리보기"></a> | [이름 없는 조립품](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1%20%EC%86%94%EB%A3%A8%EC%85%981/.SLDASM) | `SLDASM` |
 | <a href="images/cad/sw-056.png"><img src="images/cad/sw-056.png" width="126" alt="어셈블리2 내장 미리보기"></a> | [어셈블리2](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1%20%EC%86%94%EB%A3%A8%EC%85%981/%EC%96%B4%EC%85%88%EB%B8%94%EB%A6%AC2.SLDASM) | `SLDASM` |
 
-### [미세먼지신호등 솔루션2](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1%20%EC%86%94%EB%A3%A8%EC%85%982)
+### [누름식 고정장치 · 설계안 2](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1%20%EC%86%94%EB%A3%A8%EC%85%982)
 
 | 미리보기 | 원본 파일 | 형식 |
 |:--:|---|---|
@@ -31,7 +31,7 @@
 
 ## 부품
 
-### [미세먼지신호등 솔루션1](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1%20%EC%86%94%EB%A3%A8%EC%85%981)
+### [누름식 고정장치 · 설계안 1](assemblies/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%8B%A0%ED%98%B8%EB%93%B1%20%EC%86%94%EB%A3%A8%EC%85%981)
 
 | 미리보기 | 원본 파일 | 형식 |
 |:--:|---|---|

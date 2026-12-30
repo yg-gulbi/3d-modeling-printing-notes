@@ -11,12 +11,12 @@
 | [손목 카메라 보호대](camera-guard/README.md) | 카메라 시야를 열어 둔 채 위아래에 보호 턱을 배치했습니다. | [D435i 보호대](camera-guard/README.md) |
 | [2륜 밸런싱 로봇](balancing-robot/README.md) | 센서의 시야를 가리지 않으면서 배터리와 제어 보드를 꺼내기 쉽게 배치했습니다. | [회전 GIF](balancing-robot/gallery/electronics.md) · [원본 CAD](balancing-robot/cad.md) |
 | [패싱 엘리베이터](passing-elevator/README.md) | 캐빈 바닥과 연결부를 나눠 설계하고, 출력한 시험대에서 두 가지 동작을 비교했습니다. | [회전 GIF](passing-elevator/gallery/base.md) · [원본 CAD](passing-elevator/cad.md) |
-| [미세먼지 신호등](dust-signal-light/README.md) | LED 판에 손이 잘 닿지 않아 기둥 방향을 바꾸고, 판을 눌러 여는 구조를 비교했습니다. | [원본 CAD](dust-signal-light/cad.md) |
+| [누름식 고정장치](dust-signal-light/README.md) | 판을 눌러 고정하는 푸시 래치의 스프링 배치와 걸림 구조를 비교합니다. | [원본 CAD](dust-signal-light/cad.md) |
 | [사이클론 집진기](cyclone-systems/README.md) | 일반형에서 신형과 이중형으로 바꾸며 몸통, 차단막, 유입부를 어떻게 나눴는지 볼 수 있습니다. | [회전 GIF](cyclone-systems/gallery/classic.md) · [원본 CAD](cyclone-systems/cad.md) |
 | [지능형 의자](intelligent-chair/README.md) | 축소 모형으로 센서 배치를 확인하고 실제 크기 본체를 10조각으로 나눠 출력했습니다. | [회전 GIF](intelligent-chair/gallery/shell.md) · [원본 CAD](intelligent-chair/cad.md) |
 | [MAPXIII](mapxiii/README.md) | 내부 부품과 외장을 나눠 만든 조립 모델입니다. 앞면 단자와 위·아래 덮개의 위치를 살펴볼 수 있습니다. | [원본 CAD](mapxiii/cad.md) |
 | [기계요소 설계](mechanical-design-exercises/README.md) | 스프링 단면과 팔 형상을 바꾸고 판 부착장치와 너트 구멍의 모양을 비교했습니다. | [회전 GIF](mechanical-design-exercises/gallery/spring.md) · [원본 CAD](mechanical-design-exercises/cad.md) |
-| [생활용품과 기구](utility-and-mechanism-models/README.md) | 책갈피와 컵받이부터 회전운동을 왕복운동으로 바꾸는 기구의 부품까지 모았습니다. | [회전 GIF](utility-and-mechanism-models/gallery/engine.md) · [원본 CAD](utility-and-mechanism-models/cad.md) |
+| [생활용품과 기구](utility-and-mechanism-models/README.md) | 왕복기관의 움직임과 책갈피, 컵받이 등 생활용품을 볼 수 있습니다. | [왕복기관 조립 예시](utility-and-mechanism-models/gallery/engine.md) · [원본 CAD](utility-and-mechanism-models/cad.md) |
 
 ## 부품별 회전 GIF
 

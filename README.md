@@ -43,18 +43,18 @@
 
 <table>
 <tr>
-<td width="34%" align="center" valign="middle"><a href="portfolio/dust-signal-light/README.md"><img src="portfolio/dust-signal-light/images/views/dust-signal-light-solution-2.gif" width="100%" alt="LED 판에 접근하기 위한 개폐 구조"></a><br><a href="portfolio/dust-signal-light/README.md"><b>신호등</b></a><br><sub>미세먼지 표시</sub></td>
+<td width="34%" align="center" valign="middle"><a href="portfolio/dust-signal-light/README.md"><img src="portfolio/dust-signal-light/images/views/dust-signal-light-solution-2.gif" width="100%" alt="판을 눌러 고정하는 푸시 래치의 조립도와 분해도"></a><br><a href="portfolio/dust-signal-light/README.md"><b>푸시 래치</b></a><br><sub>눌러서 고정</sub></td>
 <td width="33%" align="center" valign="middle"><a href="portfolio/cyclone-systems/README.md"><img src="portfolio/cyclone-systems/images/views/double-cyclone.gif" width="100%" alt="이중 사이클론의 몸통과 유입부"></a><br><a href="portfolio/cyclone-systems/README.md"><b>사이클론</b></a><br><sub>이중 집진기</sub></td>
 <td width="33%" align="center" valign="middle"><a href="portfolio/mapxiii/README.md"><img src="portfolio/mapxiii/images/views/mapxiii.gif" width="100%" alt="MAPXIII의 덮개와 전면 단자"></a><br><a href="portfolio/mapxiii/README.md"><b>MAPXIII</b></a><br><sub>전면 단자</sub></td>
 </tr>
 </table>
 
-### 기계요소와 생활용품
+### 기계요소와 왕복기관
 
 <table>
 <tr>
 <td width="50%" align="center" valign="middle"><a href="portfolio/mechanical-design-exercises/README.md"><img src="portfolio/mechanical-design-exercises/images/rotation/mechanism-149-twin-springs.gif" width="100%" alt="두 스프링과 판이 결합된 구조"></a><br><a href="portfolio/mechanical-design-exercises/README.md"><b>기계요소 설계</b></a><br><sub>스프링과 부착판</sub></td>
-<td width="50%" align="center" valign="middle"><a href="portfolio/utility-and-mechanism-models/README.md"><img src="portfolio/utility-and-mechanism-models/images/rotation/utility-183-shaft-1.gif" width="100%" alt="회전운동을 왕복운동으로 바꾸는 기구의 회전축"></a><br><a href="portfolio/utility-and-mechanism-models/README.md"><b>생활용품과 기구</b></a><br><sub>왕복 기구의 회전축</sub></td>
+<td width="50%" align="center" valign="middle"><a href="portfolio/utility-and-mechanism-models/gallery/engine.md"><img src="portfolio/utility-and-mechanism-models/images/views/reciprocating-assembly.gif" width="100%" alt="회전축 두 개와 긴 암을 조립한 왕복기관의 운동 시뮬레이션"></a><br><a href="portfolio/utility-and-mechanism-models/gallery/engine.md"><b>왕복기관</b></a><br><sub>전체 조립 · 시뮬레이션</sub></td>
 </tr>
 </table>
 

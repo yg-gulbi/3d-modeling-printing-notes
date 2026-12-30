@@ -57,7 +57,7 @@
 
 **전체 313경로 · 고유 STL 282개.** [원본 파일별 미리보기 목록](../docs/branches/model-previews.csv)에는 STEP과 CAD도 함께 들어 있습니다. 실물이 있는 프로젝트에서도 모든 버전의 출력을 확인한 것은 아닙니다.
 
-[미세먼지 신호등](../portfolio/dust-signal-light/README.md)과 [MAPXIII](../portfolio/mapxiii/README.md)는 조립 화면과 CAD 원본을 볼 수 있습니다. [진행 중인 헤드풀](https://github.com/yg-gulbi/SKULLIFT#readme)에서는 P12 조립 렌더와 진행 상태를 공개합니다.
+[누름식 고정장치](../portfolio/dust-signal-light/README.md)와 [MAPXIII](../portfolio/mapxiii/README.md)는 조립 화면과 CAD 원본을 볼 수 있습니다. [진행 중인 헤드풀](https://github.com/yg-gulbi/SKULLIFT#readme)에서는 P12 조립 렌더와 진행 상태를 공개합니다.
 
 ## 부품을 찾는 방법
 
