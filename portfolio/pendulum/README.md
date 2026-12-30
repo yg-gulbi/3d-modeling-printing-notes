@@ -46,3 +46,11 @@
 </table>
 
 [조립 안내와 STEP 원본](https://github.com/yg-gulbi/input-shaper/tree/ad7a843179b440a30065ecc1450802b853339e1f/hardware/pendulum_v1)
+
+## 네 부품을 한 판에 배치한 사례
+
+진자 V2의 세 부품과 [스크래퍼 받침](../paving-tools/gallery/scrapers.md)을 한 판에 놓았습니다. 받침은 협동로봇 공구에 쓰입니다.
+
+[![진자 세 부품과 스크래퍼 받침 배치](images/rotation/print-384.gif)](exports/mixed-plate/RG2_4parts_V2.stl)
+
+[4종 배치 STL](exports/mixed-plate/RG2_4parts_V2.stl)

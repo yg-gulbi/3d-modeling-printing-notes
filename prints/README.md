@@ -28,6 +28,12 @@
 | 지능형 의자 | 1/5 모형으로 센서 위치를 검토하고 실물 크기 본체를 10조각으로 나눠 출력했습니다. | [제작 사진](../portfolio/intelligent-chair/README.md) · [몸체](../portfolio/intelligent-chair/gallery/shell.md) · [케이스](../portfolio/intelligent-chair/gallery/eyes.md) |
 | 패싱 엘리베이터 | 캐빈과 바닥을 분리하고 배선을 정리하는 부품과 합판 지지대를 출력했습니다. | [바닥](../portfolio/passing-elevator/gallery/base.md) · [배선](../portfolio/passing-elevator/gallery/link.md) · [지지대](../portfolio/passing-elevator/gallery/fixture.md) · [시험 영상](../portfolio/passing-elevator/notes/printed-build.md) |
 
+## 초기 설계와 출력 배치
+
+- [측정 롤러 V1~V6](../portfolio/paving-tools/README.md#측정-롤러의-변화)에서 바퀴 지름이 24 mm에서 64 mm로 커지면서 포크와 받침이 어떻게 바뀌었는지 볼 수 있습니다.
+- [스크래퍼 V1~V5와 그립 시험편](../portfolio/paving-tools/gallery/scrapers.md)에서 날 두께와 손잡이 홈을 비교할 수 있습니다.
+- [롤러 출력판](../portfolio/paving-tools/gallery/plates.md)에는 최종 6파일 배치와 이전 배치가 있습니다. [진자와 스크래퍼 받침 4종 배치](../portfolio/pendulum/README.md#네-부품을-한-판에-배치한-사례)도 함께 볼 수 있습니다.
+
 ## 출력 설계
 
 <table>
@@ -45,8 +51,8 @@
 
 | 분류 | 고유 STL | 확인할 수 있는 자료 |
 |---|---:|---|
-| [협동로봇 공구](../portfolio/paving-tools/README.md) | 17 | 실물과 설계안 |
-| [진자 미로](../portfolio/pendulum/README.md) | 5 | 출력용 설계 |
+| [협동로봇 공구](../portfolio/paving-tools/README.md) | 77 | 실물과 설계안 |
+| [진자 미로](../portfolio/pendulum/README.md) | 6 | 출력용 설계 |
 | [손목 카메라 보호대](../portfolio/camera-guard/README.md) | 1 | 출력용 설계 |
 | [지능형 의자](../portfolio/intelligent-chair/README.md) | 52 | 실물과 설계안 |
 | [2륜 밸런싱 로봇](../portfolio/balancing-robot/README.md) | 48 | 실물과 설계안 |
@@ -55,7 +61,7 @@
 | [기계요소 설계](../portfolio/mechanical-design-exercises/README.md) | 27 | 모델별 출력 여부 미확인 |
 | [생활용품과 기구](../portfolio/utility-and-mechanism-models/README.md) | 19 | 모델별 출력 여부 미확인 |
 
-**전체 242경로 · 고유 STL 221개.** [원본 파일별 미리보기 목록](../docs/branches/model-previews.csv)에는 STEP과 CAD도 함께 들어 있습니다. 실물이 있는 프로젝트에서도 모든 버전의 출력을 확인한 것은 아닙니다.
+**전체 313경로 · 고유 STL 282개.** [원본 파일별 미리보기 목록](../docs/branches/model-previews.csv)에는 STEP과 CAD도 함께 들어 있습니다. 실물이 있는 프로젝트에서도 모든 버전의 출력을 확인한 것은 아닙니다.
 
 [미세먼지 신호등](../portfolio/dust-signal-light/README.md)과 [MAPXIII](../portfolio/mapxiii/README.md)는 조립 화면과 CAD 원본을 볼 수 있습니다. [진행 중인 헤드풀](https://github.com/yg-gulbi/SKULLIFT#readme)에서는 P12 조립 렌더와 진행 상태를 공개합니다.
 

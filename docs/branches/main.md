@@ -1,5 +1,19 @@
 # main 작업 기록
 
+## 2026-12-30 · 이전 공구 설계와 출력판 공개
+
+기준 커밋은 `91e9272`다. 설계가 바뀐 이유를 이전 형상과 함께 살펴볼 수 있도록 STL 71경로와 회전 GIF 61개를 추가했다. 같은 파일이 다른 버전이나 출력판에 다시 쓰인 경우 원본 경로는 각각 남겼다.
+
+| 경로 | 이전 → 이후 | 함께 옮길 자료와 이유 |
+|---|---|---|
+| `portfolio/paving-tools/exports/roller-v1` ~ `roller-v5` | V6만 수록 → V1~V6 | 이전 부품·시험편 48경로와 `gallery/roller-v1.md` ~ `roller-v5.md`, 공구 README의 버전별 링크를 함께 둔다. |
+| `portfolio/paving-tools/exports/scrapers`, `coupons` | 스크래퍼 4경로 → 13경로(받침·시험편 포함) | 4개 수정안과 5개 시험편을 `gallery/scrapers.md`에서 비교한다. |
+| `portfolio/paving-tools/exports/plates-v2`, `plates-v4`, `plates-v5`, `plates-v6` | 7경로 → 20경로 | 이전 배치 12경로와 최종 핀·키 묶음 1경로를 `gallery/plates.md`에서 구분한다. |
+| `portfolio/pendulum/exports/mixed-plate` | 진자 6경로 → 7경로 | 손잡이·공·컵·스크래퍼 받침을 한 판에 배치한 STL과 README, 회전 그림을 함께 둔다. |
+| 두 프로젝트의 `images/rotation/`와 `docs/branches/model-previews.csv` | 공구 GIF 60개, 진자 GIF 1개 추가 | 각 원본 경로별 Git 객체, GIF 경로와 SHA-256을 CSV에서 확인한다. |
+| `README.md`, `prints/README.md`, `gallery.html` | STL 242 → 313경로, 고유 STL 221 → 282개, 갤러리 527 → 588항목 | 파일별 링크와 버전 비교, 검색 목록을 동기화했다. 실물 제작 4종과 출력 설계의 구분은 유지한다. |
+
+
 ## 2026-12-30 · 실물과 출력 파일 모음
 
 | 경로 | 이전 → 이후 | 이유와 함께 옮길 항목 |

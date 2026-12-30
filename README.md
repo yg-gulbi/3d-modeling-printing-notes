@@ -90,13 +90,13 @@
 
 두 공구의 손잡이는 같은 그리퍼에 맞췄습니다. 스크래퍼는 손잡이의 걸림턱을 바꾸고, 롤러는 벽에 닿던 잠금판을 매립형 키로 바꿨습니다.
 
-[공구를 교체하는 받침](portfolio/paving-tools/README.md) · [스크래퍼 시험편](portfolio/paving-tools/gallery/scrapers.md) · [측정 롤러 부품](portfolio/paving-tools/gallery/roller-v6.md)
+[공구를 교체하는 받침](portfolio/paving-tools/README.md) · [스크래퍼 V1~V5와 시험편](portfolio/paving-tools/gallery/scrapers.md) · [롤러 V1~V6 비교](portfolio/paving-tools/README.md#측정-롤러의-변화)
 
 ## 원본 찾기
 
 | 보고 싶은 내용 | 바로 열기 | 담긴 자료 |
 |---|---|---|
-| 형상을 돌려 보기 | [부품별 GIF](portfolio/README.md#부품별-회전-gif) | STL 221개와 STEP 4개를 원본에서 렌더링 |
+| 형상을 돌려 보기 | [부품별 GIF](portfolio/README.md#부품별-회전-gif) | STL 282개와 STEP 4개를 원본에서 렌더링 |
 | 조립품·부품·도면 보기 | [프로젝트별 CAD 목록](portfolio/README.md) | SolidWorks와 CATIA 원본, 파일에 저장된 미리보기 |
 | 형상이 달라진 이유 | [버전 기록](notes/version-iteration-notes.md) | 신호등 내부 공간, 사이클론 유로, 로봇 부품 배치 |
 | 설계에서 출력까지 | [작업 과정](notes/design-to-print-workflow.md) · [출력 연습](prints/lab-print-practice.md) | 조립 검토, 파일 내보내기, 출력 후 확인 |
@@ -142,7 +142,7 @@ Windows와 macOS에서는 마지막 명령 대신 `gallery.html`을 브라우저
 <details>
 <summary><b>파일 수와 회전 미리보기 수가 왜 다른가요?</b></summary>
 
-STL 파일 경로 242개 중 내용이 같은 사본을 묶으면 221개입니다. STEP 파일은 4개입니다. 렌더링 결과가 같은 파일은 한 GIF를 공유하며, 원본 링크는 경로별로 남겼습니다. 미세먼지 신호등과 MAPXIII는 조립 캡처와 CAD 원본으로 볼 수 있습니다.
+STL 파일 경로 313개 중 내용이 같은 사본을 묶으면 282개입니다. STEP 파일은 4개입니다. 렌더링 결과가 같은 파일은 한 GIF를 공유하며, 원본 링크는 경로별로 남겼습니다. 미세먼지 신호등과 MAPXIII는 조립 캡처와 CAD 원본으로 볼 수 있습니다.
 
 </details>
 
