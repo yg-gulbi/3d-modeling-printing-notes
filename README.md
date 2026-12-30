@@ -6,6 +6,12 @@
 
 로봇 하드웨어, 메커니즘, 케이스 설계 과정에서 도출된 **문제 정의 · 설계 의도 · 원본 CAD(`parts/source-cad`) · 조립품(`assemblies`) · 3D 프린팅 출력물(`exports`) · 실물 검증 사진(`images`)**을 프로젝트 단위로 통합 관리하는 기구설계 포트폴리오 저장소입니다.
 
+<a href="portfolio/_overview/images/stl-turntable.gif"><img src="portfolio/_overview/images/stl-turntable.gif" width="920" alt="왼쪽부터 밸런싱 로봇 보드 플레이트, 이중 사이클론 3번 부품, 스프링 모델을 회전해 보여 주는 STL 렌더링"></a>
+
+<sub>STL 원본을 각각 다른 축척으로 렌더링했습니다. 색상은 부품을 구분하기 위해 입혔습니다.</sub>
+
+<a href="portfolio/balancing-robot/exports/public-cad/balancing_robot_board_plate.stl">보드 플레이트</a> · <a href="portfolio/cyclone-systems/exports/stl/이중사이클론/이중_사이클론_3.STL">이중 사이클론 3번</a> · <a href="portfolio/mechanical-design-exercises/exports/stl/기계설계2_2/스프링.STL">스프링</a> · <a href="portfolio/_overview/images/assembly-preview-contact-sheet.png">전체 조립품 한눈에 보기</a>
+
 [![CAD](https://img.shields.io/badge/CAD-SolidWorks_%7C_CATIA-E51937)](#capabilities)
 [![Exports](https://img.shields.io/badge/Formats-STEP_%7C_STL_%7C_SLDPRT-007EC6)](#how-it-works)
 [![Projects](https://img.shields.io/badge/Portfolio-8_Project_Archives-2EA043)](#capabilities)
@@ -16,8 +22,6 @@
 ```bash
 git clone https://github.com/yg-gulbi/3d-modeling-printing-notes.git && ls portfolio/
 ```
-
-<img src="portfolio/_overview/images/assembly-preview-contact-sheet.png" alt="Assembly Preview Contact Sheet" width="820">
 
 </div>
 
