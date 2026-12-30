@@ -36,9 +36,9 @@
 
 | Version / file group | What changed | Why it changed | Keep / archive note |
 | --- | --- | --- | --- |
-| `bottom connection` variants |  |  |  |
-| `선정리` parts |  |  |  |
-| `합판지지대` scale variants |  |  |  |
+| [바닥 연결부](../portfolio/passing-elevator/gallery/base.md) | 기본형·V2·V3과 볼트 없는 바닥 | 바닥 체결 방식 검토 | 실제 장착 버전은 미확인 |
+| [선 정리](../portfolio/passing-elevator/gallery/link.md) | 암수 한 쌍과 바, 마감 부품 | 배선 고정 | 출력물 확인, 버전별 구분 미확인 |
+| [합판 지지대](../portfolio/passing-elevator/gallery/fixture.md) | 기본, 0.93, 0.85 | 크기가 다른 대안 | 파일명 기준, 최종 배율 미확인 |
 
 ## Mechanical Design Exercises
 
@@ -72,3 +72,10 @@
 | Version / file group | What changed | Why it changed | Keep / archive note |
 | --- | --- | --- | --- |
 | `켑스톤디자인` | 지능형 로봇/의자형 구조와는 별도 흐름 | 아직 세부 설명 미정 | 별도 문서로 분리할 수 있음 |
+
+
+## 출력 설계 비교
+
+- [스크래퍼와 롤러](../portfolio/paving-tools/README.md)에서 날과 손잡이의 역할, 롤러와 고정부 변경을 확인할 수 있습니다.
+- [진자 미로](../portfolio/pendulum/README.md)의 컵 내경을 유지하고 공 지름을 24 mm에서 38 mm로 바꾸자 한쪽 여유가 8 mm에서 1 mm로 줄었습니다.
+- [스마트 의자](../portfolio/intelligent-chair/README.md)는 1/5 모형에서 센서 위치를 검토한 뒤 실물 크기 본체를 10조각으로 나누어 조립했습니다.

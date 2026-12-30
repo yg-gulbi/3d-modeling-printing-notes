@@ -1,5 +1,19 @@
 # main 작업 기록
 
+## 2026-12-30 · 실물과 출력 파일 모음
+
+| 경로 | 이전 → 이후 | 이유와 함께 옮길 항목 |
+|---|---|---|
+| `README.md`, `summary-snippets.md`, `portfolio/README.md`, `prints/README.md`, `prints/lab-print-practice.md` | 8개 프로젝트와 실물 2종 → 11개 프로젝트와 실물 4종, 출력 파일별 목록 | 실물과 설계 단계 구분. 각 프로젝트의 README와 이미지 경로를 함께 유지 |
+| `portfolio/paving-tools/` | 없음 → STL 22경로 | 공구와 받침, 파지 시험편과 출력판 구분. `exports/`, `gallery/`, `images/`와 README를 묶어서 이동 |
+| `portfolio/pendulum/`, `portfolio/camera-guard/` | 없음 → 진자 6경로와 D435i 1경로 | 기존 개발 저장소는 유지. 출력 형상과 검증 범위를 각 README에 기록. 조립도 및 GIF 포함 |
+| `portfolio/intelligent-chair/`, `portfolio/balancing-robot/`, `portfolio/passing-elevator/` | 설계안 및 일부 시험 화면 → 축소·실물 의자, 복도·장애물 주행, 시험대 사진 | 각 README와 `images/`, 밸런싱 로봇의 이미지 목록 동기화 |
+| `gallery.html`, `docs/branches/model-previews.csv` | 489 → 527개 항목, STL 213 → 242경로, 고유 STL 198 → 221개 | 실물 사진 10건, 시연 7건 필터 추가. STL 29경로를 원본 기준 23개 회전 GIF로 연결. SHA-256 및 원본 Git 객체는 CSV 참조 |
+| `notes/source-inventory.md`, `notes/publication-policy.md`, `notes/version-iteration-notes.md` | 영상 예외·출처·버전 일부 누락 → 출처와 실물 확인 범위, 엘리베이터 바닥·선 정리·지지대와 공구·진자·의자의 변경 근거 | 참조한 프로젝트별 하위 문서와 출력물 모음 동시 이동 |
+
+회전 GIF는 STL 원본을 4초 동안 한 바퀴 회전한 화면이다. 크기는 STL 좌표의 외곽 범위이며 실측값과 구별한다. 기존 CAD와 원본 자료는 그대로 유지한다.
+
+
 ## 2026-12-30 · 내려받은 폴더에서 모델 검색
 
 - `README.md`의 프로젝트 갤러리에 ZIP 내려받기와 `gallery.html` 실행 방법을 추가했다. 여러 폴더를 오가지 않고 모델명과 파일 형식으로 원하는 부품을 찾을 수 있게 했다.

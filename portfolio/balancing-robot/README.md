@@ -14,6 +14,19 @@
 
 [로봇 주행 시연과 제어 코드](https://github.com/yg-gulbi/Self-Balancing-Robot-with-Arduino-and-ROS#readme) · [바퀴 시험 사진](images/balancing-robot/wheel_bench_test.jpg) · [실물과 설계 사진](images/balancing-robot/)
 
+## 출력한 본체와 센서 케이스
+
+CATIA로 본체와 카메라 헤드, 센서 케이스를 설계하고 출력해 조립했습니다. 아래는 실제 주행 영상입니다.
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><a href="images/balancing-robot/hallway.gif"><b>복도 주행</b><br><img src="images/balancing-robot/hallway.gif" width="100%" alt="복도 주행"></a><br><sub>실물 · 직선 주행</sub></td>
+<td align="center" valign="top" width="50%"><a href="images/balancing-robot/course.gif"><b>장애물 주행</b><br><img src="images/balancing-robot/course.gif" width="100%" alt="장애물 주행"></a><br><sub>실물 · 방향 전환</sub></td>
+</tr>
+</table>
+
+[주행 영상 출처](https://github.com/yg-gulbi/Self-Balancing-Robot-with-Arduino-and-ROS/tree/addff7636617fc4d7eba3561dc1aff764ffb2b95/media) · [출력 부품 전체](../../prints/README.md)
+
 ## 케이스를 열면 무엇이 보이나요?
 
 헤드에는 Gemini 335 카메라가, 본체에는 Arduino Mega, ODrive, BNO055, 수신기와 배터리가 들어갑니다. 센서의 시야, 케이블이 빠져나갈 자리, 보드를 꺼낼 순서가 부품 분할의 기준이었습니다.

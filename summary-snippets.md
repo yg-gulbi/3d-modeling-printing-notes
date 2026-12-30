@@ -1,9 +1,11 @@
-# Summary Snippets
+# 3D 설계와 프린팅
 
-## Korean
+## 한국어
 
-CATIA/SolidWorks 기반으로 밸런싱 로봇, 미세먼지 신호등, 사이클론, 엘리베이터 등 여러 모델을 설계하고, 프로젝트별로 assembly, 부품 CAD, STL/STEP export, eDrawings 캡처, 제작 노트를 함께 정리했습니다.
+11개 프로젝트의 CAD 모델과 출력용 부품을 정리했습니다. 협동로봇 공구, 밸런싱 로봇, 스마트 의자, 패싱 엘리베이터는 실물 사진과 시험 영상으로 제작 과정을 볼 수 있습니다.
 
 ## English
 
-Organized CAD modeling work into project-level portfolios, grouping assemblies, source parts, STL/STEP exports, eDrawings captures, and design notes to show assembly reasoning and iteration.
+Explore CAD models and 3D printing files across 11 projects. Photos and test footage document four builds, covering robot tools, a balancing robot, a smart chair and an elevator prototype.
+
+[프로젝트 갤러리](README.md) · [3D 프린팅 제작 기록](prints/README.md)

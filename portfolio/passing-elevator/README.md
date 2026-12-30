@@ -17,6 +17,19 @@
 
 [패싱 원본](images/media/passing.mp4) · [논패싱 원본](images/media/non-passing.mp4) · [시험대 전체 영상](images/media/physical-review.mp4) · [출력과 조립 기록](notes/printed-build.md)
 
+## 출력한 부품과 시험대
+
+팀 프로젝트에서 캐빈, 바닥, 연결부와 이송 축을 설계하고 출력·조립에 참여했습니다.
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><a href="images/media/printed-assembly-01.jpg"><b>시험대 조립 사진 1</b><br><img src="images/media/printed-assembly-01.jpg" width="100%" alt="시험대 조립 사진 1"></a><br><sub>실물 · 사진 확대</sub></td>
+<td align="center" valign="top" width="50%"><a href="images/media/printed-assembly-02.jpg"><b>시험대 조립 사진 2</b><br><img src="images/media/printed-assembly-02.jpg" width="100%" alt="시험대 조립 사진 2"></a><br><sub>실물 · 사진 확대</sub></td>
+</tr>
+</table>
+
+[출력물 모음](../../prints/README.md) · [실물 시험 원본](notes/printed-build.md)
+
 ## 캐빈을 어떻게 나눴나요?
 
 캐빈 바닥과 연결부를 분리해 바닥 체결 방식과 리니어 장치의 연결 위치를 검토했습니다. 케이블을 잡는 부품과 합판 지지대는 별도 출력물입니다.

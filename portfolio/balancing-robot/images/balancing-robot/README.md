@@ -12,4 +12,5 @@
 | `robot_open_front.png` | open-front hardware view |
 | `tethered_driving_practice.jpg` | tethered driving and tuning stage |
 | `wheel_bench_test.jpg` | wheel / motor bench test stage |
-
+| [hallway.gif](hallway.gif) | 실물 복도 주행 |
+| [course.gif](course.gif) | 실물 장애물 주행 |

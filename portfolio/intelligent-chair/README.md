@@ -2,7 +2,22 @@
 
 # 지능형 의자
 
-의자 몸체와 등받이를 여러 번 바꾸고 센서와 제어 보드가 들어갈 자리를 살펴봤습니다.
+등받이의 거리 센서와 좌판의 압력 센서로 착석 자세를 감지하는 의자입니다. 1/5 모형에서 센서 위치를 먼저 살펴본 뒤 실제 크기로 만들었습니다.
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><a href="images/build/chair-small.jpg"><b>1/5 축소 모형</b><br><img src="images/build/chair-small.jpg" width="100%" alt="1/5 축소 모형"></a><br><sub>센서 배치 확인</sub></td>
+<td align="center" valign="top" width="50%"><a href="images/build/chair-big.jpg"><b>실물 크기 시제품</b><br><img src="images/build/chair-big.jpg" width="100%" alt="실물 크기 시제품"></a><br><sub>분할 출력한 본체와 목재 프레임</sub></td>
+</tr>
+</table>
+
+## 본체를 열 조각으로 나눠 출력한 과정
+
+실물 크기의 흰색 본체를 10조각으로 나눠 출력하고 목재 프레임 위에 조립했습니다. 등받이에는 거리 센서가 앞을 보도록 구멍을 두고 센서와 제어 보드의 케이스를 따로 설계했습니다.
+
+[몸체 설계안](gallery/shell.md) · [센서와 보드 케이스](gallery/eyes.md) · [전체 출력 기록](../../prints/README.md)
+
+아래 GIF는 설계 과정에서 비교한 형상입니다. 몸통 V1~V10의 번호는 설계 순서이며 완성품을 나눈 열 조각의 번호와는 별개입니다.
 
 **[의자 몸통 변천](gallery/shell.md) · [몸체와 등받이](gallery/body.md) · [눈과 제어 보드](gallery/eyes.md) · [지지대와 덮개](gallery/support.md) · [케이스와 트러스](gallery/fit.md)**
 
